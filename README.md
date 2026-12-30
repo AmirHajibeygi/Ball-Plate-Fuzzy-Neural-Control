@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="images/Figure_01.png" alt="Photograph of the experimental ball-and-plate platform." width="680">
+
+<sub>Photograph of the experimental ball-and-plate platform.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can a two-axis ball-and-plate system be balanced using multiple control strategies? |
+| **Method** | Combine conventional controllers, neural approximations and a fuzzy supervisor on an Arduino-based experimental platform. |
+| **Result and scope** | The repository includes experimental figures and code; hardware behavior and results were not independently reproduced during repository preparation. |
+
+**Contents:** [Control architecture](#control-architecture) · [Project figures and experimental results](#project-figures-and-experimental-results) · [Project contents](#project-contents) · [Approach](#approach) · [Python supervisor](#python-supervisor) · [Arduino sketches](#arduino-sketches) · [Research data and code archive](#research-data-and-code-archive) · [Project team](#project-team) · [Status and reproducibility](#status-and-reproducibility)
+
+**Related projects:** [nonlinear process control](https://github.com/AmirHajibeygi/Photobioreactor-Nonlinear-Control)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 This project investigates the control of a two-axis ball-and-plate system using conventional controllers, neural-network approximations, and a fuzzy supervisor. The experimental platform uses an Arduino, two servo motors, and a resistive touchscreen for position measurement. A Python program computes supervisory weights and communicates with the Arduino over a serial connection.
