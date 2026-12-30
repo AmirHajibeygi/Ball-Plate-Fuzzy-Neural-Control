@@ -1,5 +1,10 @@
 # Ball-and-Plate Control with Fuzzy Supervision and Neural Networks
 
+**EXPERIMENTAL CONTROL · MACHINE LEARNING**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 This project investigates the control of a two-axis ball-and-plate system using conventional controllers, neural-network approximations, and a fuzzy supervisor. The experimental platform uses an Arduino, two servo motors, and a resistive touchscreen for position measurement. A Python program computes supervisory weights and communicates with the Arduino over a serial connection.
