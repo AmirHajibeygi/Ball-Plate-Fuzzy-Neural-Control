@@ -76,6 +76,10 @@ For supported options, run the script with `--help`. The program writes logs and
 
 Open a sketch in the Arduino IDE, select the appropriate board and serial port, and review the pin assignments and connected hardware before uploading. The sketches use the Arduino Servo library; `Final_MLP.ino` also includes AVR-specific support when compiled for AVR targets. The correct board, wiring, calibration, and controller–supervisor pairing should be confirmed for the experimental setup.
 
+## Research data and code archive
+
+The project manuscript identifies the datasets and control codes as available in the [Zenodo research-data record](https://doi.org/10.5281/zenodo.25719576). This DOI identifies the data archive; it is not presented here as a journal-publication DOI.
+
 ## Project team
 
 Amir Hajibeygi, Seyyed Erfan Hosseini, and Ehsan Vafa — Sharif University of Technology.
