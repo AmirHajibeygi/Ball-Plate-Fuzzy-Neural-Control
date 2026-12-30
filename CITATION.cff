@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+type: software
+title: "Ball-and-Plate Control with Fuzzy Supervision and Neural Networks"
+authors:
+  - given-names: "Amir"
+    family-names: "Hajibeygi"
+  - given-names: "Seyyed Erfan"
+    family-names: "Hosseini"
+  - given-names: "Ehsan"
+    family-names: "Vafa"
+repository-code: "https://github.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control"
