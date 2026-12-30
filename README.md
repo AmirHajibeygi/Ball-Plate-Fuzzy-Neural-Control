@@ -8,6 +8,34 @@ This project investigates the control of a two-axis ball-and-plate system using 
 
 *Simplified diagram of the software and hardware connections.*
 
+## Project figures and experimental results
+
+The project includes original figures illustrating the hardware, controller design, supervisory system, and experimental evaluation. See the [complete figure guide](figures/README.md) for all 17 figures and their explanations.
+
+### Experimental platform
+
+![Photograph of the ball-and-plate device](images/Figure_01.png)
+
+The device uses a touchscreen to measure ball position, two servo motors to tilt the plate, and an Arduino for sensing and actuation. [View the original figure](figures/Figure_01.pdf).
+
+### Fuzzy supervisor
+
+![Architecture of the fuzzy supervisor](images/Figure_09.png)
+
+The Python supervisor calculates controller weights from measured state information; the Arduino evaluates and blends the controller outputs. [View the original figure](figures/Figure_09.pdf).
+
+### Blended-controller experiment
+
+![Trajectory, position, fuzzy inputs, and controller weights](images/Figure_14.png)
+
+This 60-second test displays the ball trajectory, position, fuzzy inputs, and controller weights. [View the original figure](figures/Figure_14.pdf).
+
+### Position-error comparison
+
+![Comparison of position error across controller runs](images/Figure_16.png)
+
+This comparison shows error distributions and root-mean-square error for seven experimental runs after the first five seconds. The results apply to the displayed test conditions; differences in starting conditions should be considered when interpreting them. [View the original figure](figures/Figure_16.pdf).
+
 ## Project contents
 
 | Path | Contents |
